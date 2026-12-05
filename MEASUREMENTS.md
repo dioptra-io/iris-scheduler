@@ -4,7 +4,8 @@
 
 Name | UUID | Tool | S  | A  | Created | Start | End | Duration
 --   | --   | --   | -- | -- | --      | --    | --  | --
-zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/cc2f6298-687c-4d5c-a5cc-4a393a3bed0f">cc2f6298</a> | diamond-miner | O | 10 | 2026-12-05 03:56:48 | 2026-12-05 03:56:52 | None | None
+ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/e95aad20-136a-4733-971f-a7045f0c2a85">e95aad20</a> | yarrp | O | 10 | 2026-12-05 13:01:46 | 2026-12-05 13:01:54 | None | None
+zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/d5c4681e-4bbb-475e-b6a7-07d9e416796b">d5c4681e</a> | diamond-miner | O | 10 | 2026-12-05 13:08:30 | 2026-12-05 13:08:33 | None | None
 
 ## Per name
 
@@ -1213,6 +1214,7 @@ ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/2642d357-3c07-4
 ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/a3587665-eacf-4378-9baf-d2b32e671ea4">a3587665</a> | yarrp | F | 10 | 2026-12-02 08:06:51 | 2026-12-02 08:06:59 | 2026-12-02 11:28:32 | 3:21:33
 ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/fe19e381-a1d8-4203-9345-ea6d5f6ca10d">fe19e381</a> | yarrp | F | 10 | 2026-12-03 09:54:01 | 2026-12-03 09:54:09 | 2026-12-03 13:23:47 | 3:29:38
 ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/1a553900-0fbe-4d89-b2ff-0ec2b5df80dd">1a553900</a> | yarrp | F | 10 | 2026-12-04 07:09:39 | 2026-12-04 07:09:47 | 2026-12-04 10:46:58 | 3:37:11
+ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/e95aad20-136a-4733-971f-a7045f0c2a85">e95aad20</a> | yarrp | O | 10 | 2026-12-05 13:01:46 | 2026-12-05 13:01:54 | None | None
 </details>
 
 <details>
@@ -5290,6 +5292,7 @@ zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/eab97983-0189
 zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/edb3955d-974e-4948-b5ad-58be6ef56420">edb3955d</a> | diamond-miner | F | 10 | 2026-12-04 07:16:22 | 2026-12-04 07:16:25 | 2026-12-04 11:41:49 | 4:25:24
 zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/9b448a0c-a47f-4775-ae2a-34b456e17913">9b448a0c</a> | diamond-miner | F | 10 | 2026-12-04 15:50:17 | 2026-12-04 15:50:20 | 2026-12-04 17:14:00 | 1:23:40
 zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/9e8c080c-3517-4031-8c48-f17496eae693">9e8c080c</a> | diamond-miner | F | 10 | 2026-12-04 22:51:07 | 2026-12-04 22:51:10 | 2026-12-05 00:03:17 | 1:12:07
-zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/cc2f6298-687c-4d5c-a5cc-4a393a3bed0f">cc2f6298</a> | diamond-miner | O | 10 | 2026-12-05 03:56:48 | 2026-12-05 03:56:52 | None | None
+zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/cc2f6298-687c-4d5c-a5cc-4a393a3bed0f">cc2f6298</a> | diamond-miner | F | 10 | 2026-12-05 03:56:48 | 2026-12-05 03:56:52 | 2026-12-05 05:02:55 | 1:06:03
+zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/d5c4681e-4bbb-475e-b6a7-07d9e416796b">d5c4681e</a> | diamond-miner | O | 10 | 2026-12-05 13:08:30 | 2026-12-05 13:08:33 | None | None
 </details>
 
