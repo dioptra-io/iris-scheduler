@@ -4,7 +4,6 @@
 
 Name | UUID | Tool | S  | A  | Created | Start | End | Duration
 --   | --   | --   | -- | -- | --      | --    | --  | --
-ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/95bad47b-fc2f-4ff1-8363-d071d111cf82">95bad47b</a> | yarrp | O | 10 | 2026-12-15 09:22:11 | 2026-12-15 09:22:19 | None | None
 zeph-gcp-daily | <a href="https://api.iris.dioptra.io/measurements/50db690a-cc99-43d7-a37e-fe55a27df6e5">50db690a</a> | diamond-miner | O | 10 | 2026-12-15 09:29:33 | 2026-12-15 09:29:37 | None | None
 
 ## Per name
@@ -1224,7 +1223,7 @@ ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/4498480c-ebd6-4
 ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/170c2801-74ff-4631-8e03-21ee077b947e">170c2801</a> | yarrp | F | 10 | 2026-12-12 08:20:48 | 2026-12-12 08:20:56 | 2026-12-12 11:47:55 | 3:26:59
 ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/9c1492d1-2990-47d3-8794-9702c7ae50f6">9c1492d1</a> | yarrp | F | 10 | 2026-12-13 13:33:44 | 2026-12-13 13:33:54 | 2026-12-13 17:49:49 | 4:15:55
 ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/7881f07b-1062-4ee8-964f-a34460a7af86">7881f07b</a> | yarrp | F | 10 | 2026-12-14 04:37:47 | 2026-12-14 04:37:57 | 2026-12-14 09:25:21 | 4:47:24
-ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/95bad47b-fc2f-4ff1-8363-d071d111cf82">95bad47b</a> | yarrp | O | 10 | 2026-12-15 09:22:11 | 2026-12-15 09:22:19 | None | None
+ipv6-hitlist | <a href="https://api.iris.dioptra.io/measurements/95bad47b-fc2f-4ff1-8363-d071d111cf82">95bad47b</a> | yarrp | F | 10 | 2026-12-15 09:22:11 | 2026-12-15 09:22:19 | 2026-12-15 13:28:29 | 4:06:10
 </details>
 
 <details>
