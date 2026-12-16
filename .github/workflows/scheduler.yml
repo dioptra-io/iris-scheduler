@@ -3,16 +3,14 @@ name: Scheduler
 concurrency: iris-scheduler
 on:
   push:
-    paths-ignore: ['README.md']
+    paths-ignore: ['README.md', 'MEASUREMENTS.md']
     branches:
       - main
-  schedule:
-    - cron: '3/15 * * * *' # runs at :03, :18, :33, :48
-  workflow_dispatch: # to enable manual trigger via API
+  workflow_dispatch:
     inputs:
-      # optional Define inputs to pass custom data to the workflow
       dry_run:
         description: 'Run scheduler in dry run mode'
+        type: boolean
         required: false
         default: true
 jobs:
